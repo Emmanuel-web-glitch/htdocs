@@ -1,0 +1,5 @@
+Laptop|Electrónica|15000|5
+Mouse|Accesorios|350|20
+Teclado|Accesorios|800|10
+Monitor|Electrónica|4200|7
+USB|Almacenamiento|200|30
